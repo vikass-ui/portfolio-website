@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vikas S | Artificial Intelligence &amp; Data Science Portfolio</title>
+  <meta name="description" content="Personal brand portfolio and dashboard of Vikas S, Artificial Intelligence & Data Science student at Karunya Institute of Technology and Sciences. Explore AI, ML, IoT, and Data Analytics projects, certifications, and achievements.">
+  
+  <!-- Google Fonts: Inter, Outfit, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress-bar" id="scroll-progress"></div>
+
+  <!-- Ambient Glow Elements -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+  <div class="ambient-glow glow-3"></div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <!-- Header & Navigation Bar -->
+  <header id="main-header" class="header">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-logo" id="nav-brand-logo">
+        <span class="logo-accent">&lt;</span>Vikas<span class="logo-dot">.AI</span><span class="logo-accent">/&gt;</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#hero" class="nav-link active" id="nav-link-home">Home</a></li>
+          <li class="nav-item"><a href="#dashboard" class="nav-link" id="nav-link-dashboard">Dashboard</a></li>
+          <li class="nav-item"><a href="#projects" class="nav-link" id="nav-link-projects">Projects</a></li>
+          <li class="nav-item"><a href="#certifications" class="nav-link" id="nav-link-certs">Certifications</a></li>
+          <li class="nav-item"><a href="#achievements" class="nav-link" id="nav-link-achieve">Achievements</a></li>
+          <li class="nav-item"><a href="#about" class="nav-link" id="nav-link-about">About</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link" id="nav-link-contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="mailto:vikass93621@gmail.com" class="btn btn-outline-sm" id="btn-get-in-touch" title="Send email to Vikas S">
+          <i data-lucide="mail" class="btn-icon"></i>
+          <span>Get in Touch</span>
+        </a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+          <i data-lucide="menu" id="menu-icon"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Navigation -->
+  <div class="mobile-drawer" id="mobile-drawer">
+    <div class="drawer-header">
+      <span class="brand-logo"><span class="logo-accent">&lt;</span>Vikas<span class="logo-dot">.AI</span><span class="logo-accent">/&gt;</span></span>
+      <button class="drawer-close" id="drawer-close" aria-label="Close menu">
+        <i data-lucide="x"></i>
+      </button>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="#hero" class="drawer-link">Home</a></li>
+      <li><a href="#dashboard" class="drawer-link">Dashboard</a></li>
+      <li><a href="#projects" class="drawer-link">Projects</a></li>
+      <li><a href="#certifications" class="drawer-link">Certifications</a></li>
+      <li><a href="#achievements" class="drawer-link">Achievements</a></li>
+      <li><a href="#about" class="drawer-link">About</a></li>
+      <li><a href="#contact" class="drawer-link">Contact</a></li>
+    </ul>
+    <div class="drawer-footer">
+      <a href="mailto:vikass93621@gmail.com" class="social-chip" id="drawer-email">
+        <i data-lucide="mail"></i> Email
+      </a>
+      <a href="tel:+916362365023" class="social-chip" id="drawer-phone">
+        <i data-lucide="phone"></i> Call
+      </a>
+      <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-chip" id="drawer-linkedin">
+        <i data-lucide="linkedin"></i> LinkedIn
+      </a>
+    </div>
+  </div>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section id="hero" class="hero-section section">
+      <div class="container hero-grid">
+        <!-- Hero Left Content -->
+        <div class="hero-left">
+          <div class="hero-badge">
+            <span class="status-indicator-dot"></span>
+            <span>Open to AI &amp; Data Science Collaborations</span>
+          </div>
+
+          <div class="hero-title-group">
+            <p class="hero-greeting">Hello, I'm</p>
+            <h1 class="hero-name">VIKAS S</h1>
+            <div class="hero-role-wrapper">
+              <span class="hero-role-prefix">Passionate about </span>
+              <span class="hero-role-typing" id="hero-typing">Artificial Intelligence &amp; Data Science</span>
+            </div>
+          </div>
+
+          <p class="hero-description">
+            Undergraduate at <strong>Karunya Institute of Technology and Sciences</strong> specializing in Artificial Intelligence &amp; Data Science. Actively engineering IoT-driven hardware solutions, predictive machine learning models, and intelligent real-world data pipelines.
+          </p>
+
+          <!-- Direct CTA & Contact Buttons -->
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary" id="btn-hero-projects">
+              <span>Explore Projects</span>
+              <i data-lucide="arrow-right" class="btn-icon"></i>
+            </a>
+            <a href="mailto:vikass93621@gmail.com" class="btn btn-secondary" id="btn-hero-email">
+              <i data-lucide="mail" class="btn-icon"></i>
+              <span>vikass93621@gmail.com</span>
+            </a>
+            <a href="tel:+916362365023" class="btn btn-outline" id="btn-hero-phone">
+              <i data-lucide="phone" class="btn-icon"></i>
+              <span>+91 6362365023</span>
+            </a>
+          </div>
+
+          <!-- Quick Tech Stack Badges -->
+          <div class="hero-quick-tags">
+            <span class="tech-pill"><i data-lucide="terminal" class="pill-icon"></i> Python</span>
+            <span class="tech-pill"><i data-lucide="cpu" class="pill-icon"></i> Machine Learning</span>
+            <span class="tech-pill"><i data-lucide="bar-chart-2" class="pill-icon"></i> Data Analytics</span>
+            <span class="tech-pill"><i data-lucide="radio" class="pill-icon"></i> IoT &amp; ESP32</span>
+            <span class="tech-pill"><i data-lucide="database" class="pill-icon"></i> SQL</span>
+          </div>
+        </div>
+
+        <!-- Hero Right Content: Professional Profile Photo -->
+        <div class="hero-right">
+          <div class="profile-card-wrapper" id="hero-profile-card">
+            <div class="profile-glow-ring"></div>
+            <div class="profile-frame">
+              <img 
+                src="public/images/profile/profile-vikas.png" 
+                alt="Vikas S - Artificial Intelligence & Data Science Student" 
+                class="profile-img" 
+                id="hero-profile-img"
+                loading="eager"
+                onerror="this.onerror=null; this.src='public/images/profile/profile-vikas.jpg';"
+              >
+              <div class="profile-badge-overlay">
+                <span class="badge-icon"><i data-lucide="sparkles"></i></span>
+                <div class="badge-text">
+                  <span class="badge-title">Vikas S</span>
+                  <span class="badge-sub">AI &amp; DS Student • 2nd Year</span>
+                </div>
+              </div>
+            </div>
+            <div class="profile-caption">
+              <span class="caption-dot"></span>
+              <span>Karunya Institute of Technology and Sciences</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Identity Ribbon -->
+      <div class="container">
+        <div class="hero-stats-ribbon">
+          <div class="stat-ribbon-item">
+            <div class="stat-icon-wrap"><i data-lucide="graduation-cap"></i></div>
+            <div class="stat-meta">
+              <span class="stat-label">Institution</span>
+              <span class="stat-val">Karunya University</span>
+            </div>
+          </div>
+          <div class="stat-ribbon-item">
+            <div class="stat-icon-wrap"><i data-lucide="code-2"></i></div>
+            <div class="stat-meta">
+              <span class="stat-label">Specialization</span>
+              <span class="stat-val">B.Tech AI &amp; Data Science</span>
+            </div>
+          </div>
+          <div class="stat-ribbon-item">
+            <div class="stat-icon-wrap"><i data-lucide="calendar"></i></div>
+            <div class="stat-meta">
+              <span class="stat-label">Academic Status</span>
+              <span class="stat-val">2nd Year Undergraduate</span>
+            </div>
+          </div>
+          <div class="stat-ribbon-item">
+            <div class="stat-icon-wrap"><i data-lucide="award"></i></div>
+            <div class="stat-meta">
+              <span class="stat-label">Exhibition</span>
+              <span class="stat-val">MINDKRAFT 2026</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. PORTFOLIO DASHBOARD SECTION -->
+    <section id="dashboard" class="dashboard-section section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i data-lucide="layout-dashboard" class="tag-icon"></i> PORTFOLIO DASHBOARD</span>
+          <h2 class="section-title">Visual Overview &amp; Quick Stats</h2>
+          <p class="section-subtitle">A live snapshot of my academic journey, focus domains, technical toolkit, and project ecosystem.</p>
+        </div>
+
+        <div class="dashboard-grid">
+          <!-- Card 1: Profile & Identity -->
+          <div class="dash-card profile-dash-card">
+            <div class="dash-card-header">
+              <div class="dash-icon-box cyan">
+                <i data-lucide="user-check"></i>
+              </div>
+              <span class="dash-badge">PROFILE</span>
+            </div>
+            <div class="dash-card-body">
+              <h3 class="dash-val-title">Vikas S</h3>
+              <p class="dash-val-sub">AI &amp; Data Science Student</p>
+              <p class="dash-desc">Undergraduate dedicated to developing practical machine learning pipelines, deep learning algorithms, and intelligent IoT systems.</p>
+            </div>
+            <div class="dash-card-footer">
+              <a href="#about" class="dash-link"><span>Read Full Bio</span> <i data-lucide="chevron-right"></i></a>
+            </div>
+          </div>
+
+          <!-- Card 2: Academic Status -->
+          <div class="dash-card">
+            <div class="dash-card-header">
+              <div class="dash-icon-box purple">
+                <i data-lucide="graduation-cap"></i>
+              </div>
+              <span class="dash-badge">ACADEMIC TRACK</span>
+            </div>
+            <div class="dash-card-body">
+              <h3 class="dash-val-title">2nd Year Student</h3>
+              <p class="dash-val-sub">B.Tech in AI &amp; Data Science</p>
+              <p class="dash-desc">Karunya Institute of Technology and Sciences. Active coursework in Data Structures, Machine Learning Foundations, and Predictive Statistics.</p>
+            </div>
+            <div class="dash-card-footer">
+              <span class="dash-status-pill"><i data-lucide="check-circle-2"></i> Active Coursework</span>
+            </div>
+          </div>
+
+          <!-- Card 3: Projects Navigation -->
+          <div class="dash-card hover-glow">
+            <div class="dash-card-header">
+              <div class="dash-icon-box emerald">
+                <i data-lucide="folder-git-2"></i>
+              </div>
+              <span class="dash-badge">PROJECTS</span>
+            </div>
+            <div class="dash-card-body">
+              <h3 class="dash-val-title">Explore My Work</h3>
+              <p class="dash-val-sub">Practical AI, IoT &amp; Analytics</p>
+              <p class="dash-desc">From hardware-assisted Smart Helmet systems demonstrated live to statistical student performance predictive models.</p>
+            </div>
+            <div class="dash-card-footer">
+              <a href="#projects" class="dash-link highlight"><span>View Project Cards</span> <i data-lucide="arrow-right"></i></a>
+            </div>
+          </div>
+
+          <!-- Card 4: Technical Skills -->
+          <div class="dash-card">
+            <div class="dash-card-header">
+              <div class="dash-icon-box amber">
+                <i data-lucide="code-2"></i>
+              </div>
+              <span class="dash-badge">SKILLS</span>
+            </div>
+            <div class="dash-card-body">
+              <h3 class="dash-val-title">Technologies I Use</h3>
+              <p class="dash-val-sub">Tools &amp; Frameworks</p>
+              <div class="mini-tech-list">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>Scikit-Learn</span>
+                <span>TensorFlow</span>
+                <span>SQL</span>
+                <span>IoT / ESP32</span>
+              </div>
+            </div>
+            <div class="dash-card-footer">
+              <a href="#about" class="dash-link"><span>Explore Stack Matrix</span> <i data-lucide="chevron-right"></i></a>
+            </div>
+          </div>
+
+          <!-- Card 5: Certifications -->
+          <div class="dash-card hover-glow">
+            <div class="dash-card-header">
+              <div class="dash-icon-box blue">
+                <i data-lucide="award"></i>
+              </div>
+              <span class="dash-badge">CERTIFICATIONS</span>
+            </div>
+            <div class="dash-card-body">
+              <h3 class="dash-val-title">My Learning Journey</h3>
+              <p class="dash-val-sub">Verified Technical Credentials</p>
+              <p class="dash-desc">MINDKRAFT 2026 International Techno-Management Fest Certificate of Participation from Karunya Deemed University.</p>
+            </div>
+            <div class="dash-card-footer">
+              <a href="#certifications" class="dash-link highlight"><span>View Certificate</span> <i data-lucide="arrow-right"></i></a>
+            </div>
+          </div>
+
+          <!-- Card 6: Achievements -->
+          <div class="dash-card">
+            <div class="dash-card-header">
+              <div class="dash-icon-box rose">
+                <i data-lucide="trophy"></i>
+              </div>
+              <span class="dash-badge">EXPERIENCES</span>
+            </div>
+            <div class="dash-card-body">
+              <h3 class="dash-val-title">Exhibitions &amp; Events</h3>
+              <p class="dash-val-sub">Active Participation</p>
+              <p class="dash-desc">Live project presentations at technical expos, interactive computer vision bootcamps, and jury reviews.</p>
+            </div>
+            <div class="dash-card-footer">
+              <a href="#achievements" class="dash-link"><span>View Gallery</span> <i data-lucide="chevron-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PROJECTS SECTION WITH GALLERY & LIGHTBOX -->
+    <section id="projects" class="projects-section section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i data-lucide="sparkles" class="tag-icon"></i> FEATURED WORK</span>
+          <h2 class="section-title">Projects &amp; Systems Architecture</h2>
+          <p class="section-subtitle">Real-world engineering projects spanning IoT embedded systems, machine learning regression, and modern web applications. Click any image to view in full resolution.</p>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="project-filters" id="project-filters">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="ai-ml">AI &amp; Machine Learning</button>
+          <button class="filter-btn" data-filter="data-science">Data Science &amp; Analytics</button>
+          <button class="filter-btn" data-filter="iot-web">IoT &amp; Web Systems</button>
+        </div>
+
+        <!-- Project Cards Grid -->
+        <div class="projects-grid" id="projects-grid">
+          
+          <!-- PROJECT 1: Smart Helmet Health Monitoring System -->
+          <article class="project-card" data-category="iot-web ai-ml" id="project-smart-helmet">
+            <div class="project-media-container">
+              <div class="project-image-wrapper">
+                <img 
+                  src="public/images/projects/smart-helmet-01.jpg" 
+                  alt="Smart Helmet Health Monitoring System Live Exhibition Showcase and Prototype Demonstration" 
+                  class="project-img"
+                  loading="lazy"
+                  data-gallery="smart-helmet"
+                  data-index="0"
+                  data-title="Smart Helmet • Live Prototype Demonstration"
+                  data-caption="Live demonstration of the Smart Helmet Health Monitoring System at the technical exhibition booth by Life Shield Innovators."
+                >
+                <div class="image-overlay-action">
+                  <button class="btn-zoom-preview" title="View Fullscreen" data-action="open-lightbox" data-gallery="smart-helmet" data-index="0">
+                    <i data-lucide="maximize-2"></i>
+                    <span>Preview Gallery (4 Photos)</span>
+                  </button>
+                </div>
+              </div>
+              
+              <!-- Mini Gallery Thumbs -->
+              <div class="project-thumb-strip">
+                <button class="thumb-btn active" data-gallery="smart-helmet" data-index="0" title="Exhibition Booth Demo">
+                  <img src="public/images/projects/smart-helmet-01.jpg" alt="Exhibition Demo Thumbnail">
+                </button>
+                <button class="thumb-btn" data-gallery="smart-helmet" data-index="1" title="Hardware & Sensor Setup">
+                  <img src="public/images/projects/smart-helmet-02.jpg" alt="Hardware Setup Thumbnail">
+                </button>
+                <button class="thumb-btn" data-gallery="smart-helmet" data-index="2" title="Expo Crowd Presentation">
+                  <img src="public/images/projects/smart-helmet-03.jpg" alt="Crowd Presentation Thumbnail">
+                </button>
+                <button class="thumb-btn" data-gallery="smart-helmet" data-index="3" title="IoT Architecture Schematic">
+                  <img src="public/images/projects/smart-helmet-02.svg" alt="Architecture Diagram Thumbnail">
+                </button>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta-top">
+                <div class="project-category-tag">
+                  <i data-lucide="activity"></i> IoT &amp; Embedded AI
+                </div>
+                <span class="project-status-badge live"><i data-lucide="check-circle-2"></i> Live Prototype</span>
+              </div>
+              <h3 class="project-title">Smart Helmet Health Monitoring System</h3>
+              <p class="project-description">
+                An intelligent two-wheeler rider safety system integrating biometric and kinematic sensors. Continuously tracks rider vital signs (pulse &amp; SpO2), detects crash impacts via 6-axis gyro telemetry, and automatically triggers an emergency SMS containing real-time GPS coordinates.
+              </p>
+
+              <div class="project-highlights">
+                <div class="highlight-item">
+                  <i data-lucide="check" class="highlight-icon"></i>
+                  <span>ESP32 Microcontroller with MAX30102 &amp; MPU6050</span>
+                </div>
+                <div class="highlight-item">
+                  <i data-lucide="check" class="highlight-icon"></i>
+                  <span>Automated GSM/GPS Emergency Cloud Dispatch with 10s false-alarm cancel</span>
+                </div>
+                <div class="highlight-item">
+                  <i data-lucide="check" class="highlight-icon"></i>
+                  <span>MQ-3 Alcohol Sensor for smart vehicle ignition interlock</span>
+                </div>
+                <div class="highlight-item">
+                  <i data-lucide="check" class="highlight-icon"></i>
+                  <span>Demonstrated live at MINDKRAFT 2026 Technical Expo</span>
+                </div>
+              </div>
+
+              <div class="project-tags">
+                <span class="tag">ESP32</span>
+                <span class="tag">C++ / Arduino</span>
+                <span class="tag">IoT Telemetry</span>
+                <span class="tag">GPS / GSM</span>
+                <span class="tag">Health Monitoring</span>
+                <span class="tag">Live Hardware</span>
+              </div>
+
+              <div class="project-actions">
+                <button class="btn btn-primary-sm btn-open-gallery" data-gallery="smart-helmet" data-index="0">
+                  <i data-lucide="images"></i>
+                  <span>View Project Photos &amp; Diagrams</span>
+                </button>
+                <a href="#achievements" class="btn btn-outline-sm">
+                  <i data-lucide="trophy"></i>
+                  <span>Exhibition Details</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 2: Student Performance Data Analysis -->
+          <article class="project-card" data-category="data-science ai-ml" id="project-student-analysis">
+            <div class="project-media-container">
+              <div class="project-image-wrapper">
+                <img 
+                  src="public/images/projects/student-analysis-01.svg" 
+                  alt="Student Performance Data Analysis charts, correlations, and distributions" 
+                  class="project-img"
+                  loading="lazy"
+                  data-gallery="student-analysis"
+                  data-index="0"
+                  data-title="Student Performance Data Analysis"
+                  data-caption="Exploratory data analysis visualizing study time correlation (r=0.84) and score distribution across attendance groups."
+                >
+                <div class="image-overlay-action">
+                  <button class="btn-zoom-preview" title="View Fullscreen" data-action="open-lightbox" data-gallery="student-analysis" data-index="0">
+                    <i data-lucide="maximize-2"></i>
+                    <span>Preview Gallery</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Mini Gallery Thumbs -->
+              <div class="project-thumb-strip">
+                <button class="thumb-btn active" data-gallery="student-analysis" data-index="0" title="EDA Charts">
+                  <img src="public/images/projects/student-analysis-01.svg" alt="EDA Charts Thumbnail">
+                </button>
+                <button class="thumb-btn" data-gallery="student-analysis" data-index="1" title="ML Model Metrics">
+                  <img src="public/images/projects/student-analysis-02.svg" alt="ML Metrics Thumbnail">
+                </button>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta-top">
+                <div class="project-category-tag">
+                  <i data-lucide="bar-chart-2"></i> Data Science &amp; Predictive ML
+                </div>
+                <span class="project-status-badge ml"><i data-lucide="trending-up"></i> R² = 0.892</span>
+              </div>
+              <h3 class="project-title">Student Performance Data Analysis</h3>
+              <p class="project-description">
+                A rigorous end-to-end analytical study on multi-variable student academic performance data. Employs statistical correlation heatmaps, feature engineering, and regression models (Random Forest, Gradient Boosting) to pinpoint key indicators of student achievement.
+              </p>
+
+              <div class="project-highlights">
+                <div class="highlight-item">
+                  <i data-lucide="check" class="highlight-icon"></i>
+                  <span>Exploratory analysis over 1,000+ student profiles &amp; habits</span>
+                </div>
+                <div class="highlight-item">
+                  <i data-lucide="check" class="highlight-icon"></i>
+                  <span>Achieved 0.892 R² Score with tuned Random Forest Regressor</span>
+                </div>
+                <div class="highlight-item">
+                  <i data-lucide="check" class="highlight-icon"></i>
+                  <span>Identified study time &amp; attendance as 70%+ of outcome variance</span>
+                </div>
+              </div>
+
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">Pandas</span>
+                <span class="tag">Scikit-Learn</span>
+                <span class="tag">Seaborn / Matplotlib</span>
+                <span class="tag">Statistical Modeling</span>
+              </div>
+
+              <div class="project-actions">
+                <button class="btn btn-primary-sm btn-open-gallery" data-gallery="student-analysis" data-index="0">
+                  <i data-lucide="images"></i>
+                  <span>View Analysis &amp; Charts</span>
+                </button>
+                <a href="#contact" class="btn btn-outline-sm">
+                  <i data-lucide="mail"></i>
+                  <span>Inquire</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 3: Portfolio Website -->
+          <article class="project-card" data-category="iot-web" id="project-portfolio-site">
+            <div class="project-media-container">
+              <div class="project-image-wrapper">
+                <img 
+                  src="public/images/projects/portfolio-preview-01.svg" 
+                  alt="Personal Brand Portfolio Website and Visual Dashboard Mockup" 
+                  class="project-img"
+                  loading="lazy"
+                  data-gallery="portfolio-site"
+                  data-index="0"
+                  data-title="Personal Brand Portfolio &amp; Dashboard"
+                  data-caption="Modern, accessible portfolio dashboard built with responsive dark aesthetics, interactive lightbox viewer, and organized project showcases."
+                >
+                <div class="image-overlay-action">
+                  <button class="btn-zoom-preview" title="View Fullscreen" data-action="open-lightbox" data-gallery="portfolio-site" data-index="0">
+                    <i data-lucide="maximize-2"></i>
+                    <span>Preview Gallery</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="project-thumb-strip">
+                <button class="thumb-btn active" data-gallery="portfolio-site" data-index="0" title="Portfolio UI">
+                  <img src="public/images/projects/portfolio-preview-01.svg" alt="Portfolio UI Thumbnail">
+                </button>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta-top">
+                <div class="project-category-tag">
+                  <i data-lucide="globe"></i> Web &amp; UI Architecture
+                </div>
+                <span class="project-status-badge web"><i data-lucide="sparkles"></i> Responsive UI</span>
+              </div>
+              <h3 class="project-title">Personal Brand Portfolio &amp; Dashboard</h3>
+              <p class="project-description">
+                A custom-built, responsive personal brand portfolio engineered specifically for an AI &amp; Data Science student. Features a structured visual dashboard, lightbox inspection system, certificate modal verification, and seamless image management.
+              </p>
+
+              <div class="project-highlights">
+                <div class="highlight-item">
+                  <i data-lucide="check" class="highlight-icon"></i>
+                  <span>Full-screen responsive lightbox modal with keyboard navigation</span>
+                </div>
+                <div class="highlight-item">
+                  <i data-lucide="check" class="highlight-icon"></i>
+                  <span>Clean directory asset management for personal &amp; project media</span>
+                </div>
+                <div class="highlight-item">
+                  <i data-lucide="check" class="highlight-icon"></i>
+                  <span>Optimized performance with zero layout shift &amp; semantic tags</span>
+                </div>
+              </div>
+
+              <div class="project-tags">
+                <span class="tag">HTML5 / Semantic</span>
+                <span class="tag">Modern CSS</span>
+                <span class="tag">Vanilla JavaScript</span>
+                <span class="tag">UI/UX Design</span>
+              </div>
+
+              <div class="project-actions">
+                <button class="btn btn-primary-sm btn-open-gallery" data-gallery="portfolio-site" data-index="0">
+                  <i data-lucide="images"></i>
+                  <span>View Interface Previews</span>
+                </button>
+                <a href="#hero" class="btn btn-outline-sm">
+                  <i data-lucide="arrow-up"></i>
+                  <span>Scroll to Top</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CERTIFICATIONS SECTION -->
+    <section id="certifications" class="certifications-section section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i data-lucide="award" class="tag-icon"></i> CREDENTIALS</span>
+          <h2 class="section-title">Certifications &amp; Training</h2>
+          <p class="section-subtitle">Verified professional participation and technical milestones. Click below to inspect the original high-resolution certificate credential.</p>
+        </div>
+
+        <div class="certifications-grid single-cert-grid" id="certifications-grid">
+          
+          <!-- OFFICIAL VERIFIED CERTIFICATE: MINDKRAFT 2026 -->
+          <div class="cert-card featured-cert" id="cert-mindkraft-2026">
+            <div class="cert-preview-wrapper" data-cert-src="public/images/certificates/certificate-mindkraft-2026.png" data-cert-title="MINDKRAFT 2026 • Certificate of Participation" data-cert-issuer="Karunya Institute of Technology and Sciences">
+              <img 
+                src="public/images/certificates/certificate-mindkraft-2026.png" 
+                alt="MINDKRAFT 2026 Certificate of Participation for Vikas S at Karunya Institute of Technology and Sciences" 
+                class="cert-img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='public/images/certificates/certificate-mindkraft-2026.jpg';"
+              >
+              <div class="cert-overlay">
+                <button class="btn-cert-view" data-action="view-cert" data-src="public/images/certificates/certificate-mindkraft-2026.png" data-title="MINDKRAFT 2026 • Certificate of Participation" data-issuer="Karunya Institute of Technology and Sciences" data-date="27 &amp; 28 March 2026">
+                  <i data-lucide="maximize-2"></i>
+                  <span>View Fullscreen Certificate</span>
+                </button>
+              </div>
+            </div>
+            <div class="cert-body">
+              <div class="cert-meta-row">
+                <span class="cert-badge gold"><i data-lucide="award"></i> Official Certificate</span>
+                <span class="cert-id"><i data-lucide="calendar"></i> 27 &amp; 28 March 2026</span>
+              </div>
+              <h3 class="cert-name">MINDKRAFT 2026 • Certificate of Participation</h3>
+              <p class="cert-issuer"><i data-lucide="building-2"></i> Karunya Institute of Technology and Sciences, Coimbatore</p>
+              <p class="cert-topics">Certified participation in <strong>MINDKRAFT 2026</strong>, an International Level Techno-Management Fest held at Karunya Deemed University (NAAC Accredited A++, Category 1 UGC Institution).</p>
+              <div class="cert-footer">
+                <button class="btn btn-outline-sm btn-block" data-action="view-cert" data-src="public/images/certificates/certificate-mindkraft-2026.png" data-title="MINDKRAFT 2026 • Certificate of Participation" data-issuer="Karunya Institute of Technology and Sciences" data-date="27 &amp; 28 March 2026">
+                  <i data-lucide="file-check-2"></i>
+                  <span>Open Fullscreen Certificate</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ACHIEVEMENTS & EXPERIENCES SECTION (Masonry/Grid) -->
+    <section id="achievements" class="achievements-section section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i data-lucide="camera" class="tag-icon"></i> MILESTONES</span>
+          <h2 class="section-title">Achievements &amp; Experiences</h2>
+          <p class="section-subtitle">Photographic and technical milestones from hackathons, intensive workshops, symposiums, and live project demonstrations.</p>
+        </div>
+
+        <div class="masonry-grid" id="achievements-grid">
+          
+          <!-- ACHIEVEMENT 1: Smart Helmet Live Demo (Photo) -->
+          <div class="masonry-item" id="achieve-demo-1">
+            <div class="masonry-card">
+              <div class="masonry-media-wrap">
+                <img 
+                  src="public/images/achievements/smart-helmet-demo.jpg" 
+                  alt="MINDKRAFT Technical Expo Smart Helmet Demonstration" 
+                  class="masonry-img"
+                  loading="lazy"
+                  data-gallery="achievements"
+                  data-index="0"
+                  data-title="MINDKRAFT Technical Expo • Project Demonstration"
+                  data-caption="Demonstrating the Smart Helmet Health Monitoring System and vehicle chassis prototype to attendees and faculty at the Life Shield Innovators booth."
+                >
+                <div class="masonry-overlay" data-action="open-lightbox" data-gallery="achievements" data-index="0">
+                  <span class="zoom-pill"><i data-lucide="maximize-2"></i> View Full Photo</span>
+                </div>
+              </div>
+              <div class="masonry-info">
+                <div class="masonry-tag-row">
+                  <span class="badge-event rose"><i data-lucide="trophy"></i> Technical Expo</span>
+                  <span class="event-year">MINDKRAFT 2026</span>
+                </div>
+                <h3 class="masonry-title">Smart Helmet Live Exhibition Showcase</h3>
+                <p class="masonry-event">Life Shield Innovators • Project Demonstration</p>
+                <p class="masonry-desc">Demonstrated working hardware prototype featuring rider pulse tracking, collision sensors, and automated emergency alert relay.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- ACHIEVEMENT 2: Faculty / Jury Defense (Photo) -->
+          <div class="masonry-item" id="achieve-demo-2">
+            <div class="masonry-card">
+              <div class="masonry-media-wrap">
+                <img 
+                  src="public/images/achievements/mindkraft-presentation.jpg" 
+                  alt="Faculty & Jury Technical Presentation of Smart Helmet" 
+                  class="masonry-img"
+                  loading="lazy"
+                  data-gallery="achievements"
+                  data-index="1"
+                  data-title="Technical Evaluation &amp; Jury Review"
+                  data-caption="Presenting the ESP32 circuit telemetry, real-time sensor processing, and emergency dispatch pipeline to evaluation faculty."
+                >
+                <div class="masonry-overlay" data-action="open-lightbox" data-gallery="achievements" data-index="1">
+                  <span class="zoom-pill"><i data-lucide="maximize-2"></i> View Full Photo</span>
+                </div>
+              </div>
+              <div class="masonry-info">
+                <div class="masonry-tag-row">
+                  <span class="badge-event cyan"><i data-lucide="cpu"></i> Project Defense</span>
+                  <span class="event-year">Jury Review</span>
+                </div>
+                <h3 class="masonry-title">Technical Evaluation &amp; Prototype Defense</h3>
+                <p class="masonry-event">Faculty &amp; Guest Review • Hardware Architecture</p>
+                <p class="masonry-desc">Explained edge sensor telemetry, false-alarm cancellation algorithms, and ignition lock mechanism to academic reviewers.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- ACHIEVEMENT 3: Large Crowd Showcase (Photo) -->
+          <div class="masonry-item" id="achieve-demo-3">
+            <div class="masonry-card">
+              <div class="masonry-media-wrap">
+                <img 
+                  src="public/images/achievements/tech-expo-crowd.jpg" 
+                  alt="High audience engagement at the technical exhibition hall" 
+                  class="masonry-img"
+                  loading="lazy"
+                  data-gallery="achievements"
+                  data-index="2"
+                  data-title="Exhibition Hall Showcase &amp; Peer Engagement"
+                  data-caption="Presenting and explaining the Smart Helmet project to a crowded exhibition hall of fellow students, mentors, and visiting researchers."
+                >
+                <div class="masonry-overlay" data-action="open-lightbox" data-gallery="achievements" data-index="2">
+                  <span class="zoom-pill"><i data-lucide="maximize-2"></i> View Full Photo</span>
+                </div>
+              </div>
+              <div class="masonry-info">
+                <div class="masonry-tag-row">
+                  <span class="badge-event emerald"><i data-lucide="users"></i> Public Showcase</span>
+                  <span class="event-year">Grand Expo</span>
+                </div>
+                <h3 class="masonry-title">Exhibition Hall Showcase &amp; Peer Engagement</h3>
+                <p class="masonry-event">Inter-Departmental Technical Showcase</p>
+                <p class="masonry-desc">Conducted multiple interactive demo sessions for large groups of visiting engineering students and faculty.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ABOUT ME & SKILLS SECTION -->
+    <section id="about" class="about-section section">
+      <div class="container">
+        <div class="about-grid">
+          <!-- About Left: Bio & Journey -->
+          <div class="about-bio-col">
+            <div class="section-tag"><i data-lucide="user" class="tag-icon"></i> ABOUT ME</div>
+            <h2 class="section-title">Aspiring AI &amp; Data Science Professional</h2>
+            
+            <div class="about-paragraphs">
+              <p>
+                I am <strong>Vikas S</strong>, a dedicated 2nd-year undergraduate pursuing Artificial Intelligence &amp; Data Science at <strong>Karunya Institute of Technology and Sciences</strong>. I focus on bridging the gap between theoretical algorithms and real-world software and hardware engineering.
+              </p>
+              <p>
+                My projects reflect an eagerness to tackle meaningful problems—from architecting safety-critical embedded systems like the <em>Smart Helmet Health Monitor</em>, to discovering statistical patterns in educational data through machine learning regression.
+              </p>
+              <p>
+                I actively seek opportunities to collaborate with mentors, industry professionals, and fellow student developers on cutting-edge machine learning pipelines, predictive analytics, and scalable applications.
+              </p>
+            </div>
+
+            <!-- Mini profile badge in About section -->
+            <div class="about-profile-badge">
+              <div class="about-avatar-wrap">
+                <img src="public/images/profile/profile-vikas.png" alt="Vikas S Mini Avatar" class="about-avatar-img" onerror="this.onerror=null; this.src='public/images/profile/profile-vikas.jpg';">
+              </div>
+              <div class="about-avatar-info">
+                <h4 class="about-avatar-name">Vikas S</h4>
+                <p class="about-avatar-sub">B.Tech • AI &amp; Data Science (2nd Year)</p>
+              </div>
+            </div>
+
+            <div class="about-action-row">
+              <a href="#contact" class="btn btn-primary">
+                <i data-lucide="mail"></i>
+                <span>Get in Touch</span>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                <i data-lucide="linkedin"></i>
+                <span>LinkedIn Profile</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- About Right: Technical Stack Matrix -->
+          <div class="about-skills-col">
+            <div class="skills-matrix-card">
+              <div class="skills-header">
+                <i data-lucide="terminal" class="skills-header-icon"></i>
+                <div>
+                  <h3 class="skills-title">Technical Toolkit &amp; Competencies</h3>
+                  <p class="skills-subtitle">Languages, AI frameworks, and development environments</p>
+                </div>
+              </div>
+
+              <!-- Category 1: Languages -->
+              <div class="skill-category">
+                <h4 class="category-title"><i data-lucide="code"></i> Programming Languages</h4>
+                <div class="skill-pill-list">
+                  <span class="skill-tag highlight"><i data-lucide="check"></i> Python</span>
+                  <span class="skill-tag"><i data-lucide="check"></i> C / C++</span>
+                  <span class="skill-tag"><i data-lucide="check"></i> SQL</span>
+                  <span class="skill-tag"><i data-lucide="check"></i> JavaScript</span>
+                </div>
+              </div>
+
+              <!-- Category 2: Data Science & AI -->
+              <div class="skill-category">
+                <h4 class="category-title"><i data-lucide="brain"></i> Data Science &amp; AI Stack</h4>
+                <div class="skill-pill-list">
+                  <span class="skill-tag highlight"><i data-lucide="check"></i> Pandas</span>
+                  <span class="skill-tag highlight"><i data-lucide="check"></i> NumPy</span>
+                  <span class="skill-tag highlight"><i data-lucide="check"></i> Scikit-Learn</span>
+                  <span class="skill-tag"><i data-lucide="check"></i> Matplotlib &amp; Seaborn</span>
+                  <span class="skill-tag"><i data-lucide="check"></i> Machine Learning</span>
+                  <span class="skill-tag"><i data-lucide="check"></i> Exploratory Data Analysis</span>
+                </div>
+              </div>
+
+              <!-- Category 3: IoT & Hardware -->
+              <div class="skill-category">
+                <h4 class="category-title"><i data-lucide="cpu"></i> IoT &amp; Embedded Systems</h4>
+                <div class="skill-pill-list">
+                  <span class="skill-tag highlight"><i data-lucide="check"></i> ESP32</span>
+                  <span class="skill-tag"><i data-lucide="check"></i> Arduino IDE</span>
+                  <span class="skill-tag"><i data-lucide="check"></i> Sensor Telemetry</span>
+                  <span class="skill-tag"><i data-lucide="check"></i> GPS &amp; GSM Modules</span>
+                </div>
+              </div>
+
+              <!-- Category 4: Tools & Platforms -->
+              <div class="skill-category">
+                <h4 class="category-title"><i data-lucide="wrench"></i> Developer Tools</h4>
+                <div class="skill-pill-list">
+                  <span class="skill-tag"><i data-lucide="check"></i> Git &amp; GitHub</span>
+                  <span class="skill-tag"><i data-lucide="check"></i> VS Code</span>
+                  <span class="skill-tag"><i data-lucide="check"></i> Jupyter Notebook</span>
+                  <span class="skill-tag"><i data-lucide="check"></i> Google Colab</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT SECTION -->
+    <section id="contact" class="contact-section section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"><i data-lucide="send" class="tag-icon"></i> CONNECT</span>
+          <h2 class="section-title">Get in Touch</h2>
+          <p class="section-subtitle">Interested in collaborating on a machine learning project, technical hackathon, or discussing AI opportunities? Reach out below.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Contact Details -->
+          <div class="contact-info-panel">
+            <h3 class="contact-panel-title">Let's build something intelligent together</h3>
+            <p class="contact-panel-desc">I am actively seeking technical discussions, project mentorship, and internship opportunities in Artificial Intelligence and Data Science.</p>
+
+            <div class="contact-card-list">
+              <!-- Email Card with Copy button -->
+              <div class="contact-item-card" id="contact-card-email">
+                <div class="contact-icon-box email">
+                  <i data-lucide="mail"></i>
+                </div>
+                <div class="contact-item-details">
+                  <span class="contact-item-label">Email Address</span>
+                  <a href="mailto:vikass93621@gmail.com" class="contact-item-val link">vikass93621@gmail.com</a>
+                </div>
+                <button class="btn-copy-mini" onclick="window.copyToClipboard('vikass93621@gmail.com', 'Email address copied!')" title="Copy Email">
+                  <i data-lucide="copy"></i>
+                </button>
+              </div>
+
+              <!-- Phone Card with Copy button -->
+              <div class="contact-item-card" id="contact-card-phone">
+                <div class="contact-icon-box phone">
+                  <i data-lucide="phone"></i>
+                </div>
+                <div class="contact-item-details">
+                  <span class="contact-item-label">Phone / WhatsApp</span>
+                  <a href="tel:+916362365023" class="contact-item-val link">+91 6362365023</a>
+                </div>
+                <button class="btn-copy-mini" onclick="window.copyToClipboard('+916362365023', 'Phone number copied!')" title="Copy Phone">
+                  <i data-lucide="copy"></i>
+                </button>
+              </div>
+
+              <!-- LinkedIn -->
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-item-card" id="contact-card-linkedin">
+                <div class="contact-icon-box linkedin">
+                  <i data-lucide="linkedin"></i>
+                </div>
+                <div class="contact-item-details">
+                  <span class="contact-item-label">LinkedIn</span>
+                  <span class="contact-item-val">Connect on LinkedIn</span>
+                </div>
+                <i data-lucide="external-link" class="contact-item-arrow"></i>
+              </a>
+
+              <!-- GitHub -->
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact-item-card" id="contact-card-github">
+                <div class="contact-icon-box github">
+                  <i data-lucide="github"></i>
+                </div>
+                <div class="contact-item-details">
+                  <span class="contact-item-label">GitHub</span>
+                  <span class="contact-item-val">Explore Repositories</span>
+                </div>
+                <i data-lucide="external-link" class="contact-item-arrow"></i>
+              </a>
+
+              <!-- Location -->
+              <div class="contact-item-card static">
+                <div class="contact-icon-box cyan">
+                  <i data-lucide="map-pin"></i>
+                </div>
+                <div class="contact-item-details">
+                  <span class="contact-item-label">Location</span>
+                  <span class="contact-item-val">Coimbatore / India</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Contact Form -->
+          <div class="contact-form-panel">
+            <form id="contact-form" class="contact-form" onsubmit="event.preventDefault(); window.handleContactSubmit(this);">
+              <div class="form-group">
+                <label for="form-name" class="form-label">Your Name</label>
+                <input type="text" id="form-name" name="name" class="form-input" placeholder="e.g. Alex Smith" required>
+              </div>
+
+              <div class="form-group">
+                <label for="form-email" class="form-label">Email Address</label>
+                <input type="email" id="form-email" name="email" class="form-input" placeholder="e.g. alex@example.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="form-subject" class="form-label">Subject</label>
+                <input type="text" id="form-subject" name="subject" class="form-input" placeholder="e.g. AI Project Collaboration / Inquiry" required>
+              </div>
+
+              <div class="form-group">
+                <label for="form-message" class="form-label">Message</label>
+                <textarea id="form-message" name="message" rows="4" class="form-input" placeholder="Hello Vikas, I would like to discuss..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block" id="btn-submit-contact">
+                <i data-lucide="send"></i>
+                <span>Send Message</span>
+              </button>
+
+              <div class="form-status" id="form-status"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Back to Top Button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Scroll back to top">
+    <i data-lucide="chevron-up"></i>
+  </button>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <a href="#hero" class="brand-logo"><span class="logo-accent">&lt;</span>Vikas<span class="logo-dot">.AI</span><span class="logo-accent">/&gt;</span></a>
+        <p class="footer-tagline">Artificial Intelligence &amp; Data Science Student Portfolio</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#hero">Home</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="mailto:vikass93621@gmail.com" class="footer-contact-link"><i data-lucide="mail"></i> vikass93621@gmail.com</a>
+        <a href="tel:+916362365023" class="footer-contact-link"><i data-lucide="phone"></i> +91 6362365023</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Vikas S. All rights reserved.</p>
+        <p class="footer-sub">Engineered for precision, performance, and responsive presentation.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 8. UNIVERSAL FULLSCREEN LIGHTBOX MODAL -->
+  <div class="lightbox-modal" id="lightbox-modal" aria-hidden="true" role="dialog" aria-label="Image Previewer">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    
+    <div class="lightbox-container">
+      <!-- Lightbox Header Bar -->
+      <div class="lightbox-header">
+        <div class="lightbox-title-wrap">
+          <h3 class="lightbox-title" id="lightbox-title">Image Preview</h3>
+          <span class="lightbox-counter" id="lightbox-counter">1 / 1</span>
+        </div>
+        
+        <div class="lightbox-controls">
+          <button class="lightbox-ctrl-btn" id="lightbox-btn-zoom" title="Toggle Zoom">
+            <i data-lucide="zoom-in" id="zoom-icon"></i>
+          </button>
+          <button class="lightbox-ctrl-btn" id="lightbox-btn-close" title="Close Preview (Esc)">
+            <i data-lucide="x"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Main Image Viewport -->
+      <div class="lightbox-viewport" id="lightbox-viewport">
+        <button class="lightbox-nav-btn prev" id="lightbox-btn-prev" aria-label="Previous Image (Left Arrow)">
+          <i data-lucide="chevron-left"></i>
+        </button>
+
+        <div class="lightbox-img-wrapper" id="lightbox-img-wrapper">
+          <img src="" alt="Fullscreen Lightbox Image" id="lightbox-img" class="lightbox-img">
+        </div>
+
+        <button class="lightbox-nav-btn next" id="lightbox-btn-next" aria-label="Next Image (Right Arrow)">
+          <i data-lucide="chevron-right"></i>
+        </button>
+      </div>
+
+      <!-- Lightbox Footer / Caption -->
+      <div class="lightbox-footer">
+        <p class="lightbox-caption" id="lightbox-caption">Image description</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript Scripts -->
+  <script src="app.js"></script>
+  <script>
+    // Initialize Lucide Icons
+    if (window.lucide) {
+      lucide.createIcons();
+    }
+  </script>
+</body>
+</html>

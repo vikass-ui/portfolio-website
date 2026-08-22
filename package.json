@@ -1,0 +1,19 @@
+{
+  "name": "vikas-portfolio",
+  "version": "1.0.0",
+  "description": "Vikas S - Artificial Intelligence & Data Science Student Portfolio",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "start": "python -m http.server 8000",
+    "serve": "npx serve -p 8000"
+  },
+  "keywords": [
+    "portfolio",
+    "ai",
+    "data-science",
+    "vikas"
+  ],
+  "author": "Vikas S",
+  "license": "MIT"
+}
